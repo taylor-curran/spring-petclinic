@@ -1,0 +1,19 @@
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pe-eng-demo-db-config
+  labels:
+    app.kubernetes.io/name: demo-db
+    app.kubernetes.io/version: "17.5"
+    app.kubernetes.io/part-of: retail-banking
+    environment: dev
+    managed-by: kubectl
+    app: demo-db
+data:
+  type: "postgresql"
+  provider: "postgresql"
+  host: "pe-eng-demo-db-dev"
+  port: "5432"
+  database: "petclinic"
+  username: "petclinic_user"
