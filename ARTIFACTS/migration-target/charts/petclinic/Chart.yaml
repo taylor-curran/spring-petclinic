@@ -1,0 +1,20 @@
+apiVersion: v2
+name: petclinic
+description: Migrated Spring Boot Petclinic from Cloud Foundry to OpenShift
+version: 1.0.0
+appVersion: "3.3.0"
+type: application
+keywords:
+  - spring-boot
+  - petclinic
+  - java
+  - migration
+maintainers:
+  - name: Migration Team
+    email: taylor.curran@cognition.ai
+sources:
+  - https://github.com/taylor-curran/spring-petclinic
+annotations:
+  migration.source: "Cloud Foundry"
+  migration.target: "OpenShift/Kubernetes"
+  migration.date: "2025-11-17"
